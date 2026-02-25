@@ -1,0 +1,109 @@
+\contentsline {section}{\numberline {1}مقدمه: اخلاق چیست و چرا مهم است؟}{6}{section.1}%
+\contentsline {subsection}{\numberline {1.1}تمایز سه‌گانهٔ فلسفهٔ اخلاق}{6}{subsection.1.1}%
+\contentsline {section}{\numberline {2}هستی‌شناسی اخلاق: آیا واقعیت اخلاقی وجود دارد؟}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}واقع‌گرایی اخلاقی (\lr {Moral Realism})}{7}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}طبیعت‌گرایی اخلاقی (\lr {Ethical Naturalism})}{7}{subsubsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.2}غیرطبیعت‌گرایی اخلاقی (\lr {Non-naturalism})}{7}{subsubsection.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.3}برنامهٔ کرنل (\lr {Cornell Realism})}{7}{subsubsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.2}ناواقع‌گرایی اخلاقی (\lr {Moral Anti-realism})}{7}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}خطاگرایی (\lr {Error Theory})}{7}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}عاطفه‌گرایی (\lr {Emotivism})}{8}{subsubsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.3}هنجارگذاری بیانی (\lr {Expressivism})}{8}{subsubsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.4}سازه‌انگاری (\lr {Constructivism})}{8}{subsubsection.2.2.4}%
+\contentsline {section}{\numberline {3}معرفت‌شناسی اخلاق: چگونه می‌دانیم؟}{9}{section.3}%
+\contentsline {subsection}{\numberline {3.1}شهودگرایی اخلاقی (\lr {Moral Intuitionism})}{9}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}انسجام‌گرایی و تعادل تأملی (\lr {Reflective Equilibrium})}{9}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}تجربه‌گرایی اخلاقی (\lr {Moral Empiricism})}{9}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}شکاکیت اخلاقی (\lr {Moral Skepticism})}{9}{subsection.3.4}%
+\contentsline {section}{\numberline {4}سیر تاریخی اندیشهٔ اخلاقی}{10}{section.4}%
+\contentsline {subsection}{\numberline {4.1}یونان باستان: زادگاه فضیلت‌اندیشی}{10}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}قرون وسطی: اخلاق الهیاتی}{10}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}دورهٔ مدرن اولیه: عقل و قرارداد}{10}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}عصر روشنگری و مدرن: وظیفه و سود}{11}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}قرن بیستم و معاصر}{11}{subsection.4.5}%
+\contentsline {section}{\numberline {5}اخلاق هنجاری: سه پارادایم اصلی}{11}{section.5}%
+\contentsline {subsection}{\numberline {5.1}فضیلت‌گرایی (\lr {Virtue Ethics})}{11}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}وظیفه‌گرایی (\lr {Deontology})}{11}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}پیامدگرایی (\lr {Consequentialism})}{12}{subsection.5.3}%
+\contentsline {section}{\numberline {6}فرااخلاق: نقشهٔ جامع}{12}{section.6}%
+\contentsline {subsection}{\numberline {6.1}معناشناسی اخلاقی}{13}{subsection.6.1}%
+\contentsline {subsubsection}{\numberline {6.1.1}شناخت‌گرایی (\lr {Cognitivism})}{13}{subsubsection.6.1.1}%
+\contentsline {subsubsection}{\numberline {6.1.2}ناشناخت‌گرایی (\lr {Non-cognitivism})}{13}{subsubsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.2}روان‌شناسی اخلاقی}{13}{subsection.6.2}%
+\contentsline {subsubsection}{\numberline {6.2.1}درون‌گرایی انگیزشی (\lr {Motivational Internalism})}{13}{subsubsection.6.2.1}%
+\contentsline {subsubsection}{\numberline {6.2.2}برون‌گرایی انگیزشی (\lr {Motivational Externalism})}{13}{subsubsection.6.2.2}%
+\contentsline {section}{\numberline {7}جدال‌های زنده و پویا}{13}{section.7}%
+\contentsline {subsection}{\numberline {7.1}واقع‌گرایی در برابر ناواقع‌گرایی}{13}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}خاص‌گرایی در برابر عام‌گرایی}{13}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}مسئلهٔ اختلاف‌نظر اخلاقی}{14}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}معضل ترولی و شهودهای متعارض}{14}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}فضیلت‌گرایی در برابر وظیفه‌گرایی: جدال بازگشته}{14}{subsection.7.5}%
+\contentsline {section}{\numberline {8}اجماع‌ها و نقاط مشترک: آنچه راهنمای عمل است}{15}{section.8}%
+\contentsline {subsection}{\numberline {8.1}اصل آسیب و ممنوعیت شکنجه}{15}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}احترام به کرامت انسانی}{15}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}عدالت رویه‌ای و بی‌طرفی}{15}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}حقوق بشر به‌عنوان حداقل اخلاقی مشترک}{15}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}مسئولیت در قبال نسل‌های آینده}{16}{subsection.8.5}%
+\contentsline {section}{\numberline {9}موضوعات پژوهشی نوظهور و پژوهشگران شاخص}{16}{section.9}%
+\contentsline {subsection}{\numberline {9.1}اخلاق هوش مصنوعی (\lr {AI Ethics})}{16}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}عصب‌اخلاق (\lr {Neuroethics})}{16}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}اخلاق زیست‌محیطی (\lr {Environmental Ethics})}{17}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}اخلاق زیست‌پزشکی (\lr {Bioethics})}{17}{subsection.9.4}%
+\contentsline {subsection}{\numberline {9.5}اخلاق فمینیستی و اخلاق مراقبت (\lr {Care Ethics})}{17}{subsection.9.5}%
+\contentsline {subsection}{\numberline {9.6}فلسفهٔ اخلاق تجربی (\lr {Experimental Philosophy})}{17}{subsection.9.6}%
+\contentsline {section}{\numberline {10}آثار و نتایج هر انتخاب اخلاقی در زیست جمعی}{18}{section.10}%
+\contentsline {subsection}{\numberline {10.1}پیامدهای واقع‌گرایی و ناواقع‌گرایی}{18}{subsection.10.1}%
+\contentsline {subsubsection}{\numberline {10.1.1}واقع‌گرایی اخلاقی}{18}{subsubsection.10.1.1}%
+\contentsline {subsubsection}{\numberline {10.1.2}ناواقع‌گرایی اخلاقی}{18}{subsubsection.10.1.2}%
+\contentsline {subsection}{\numberline {10.2}پیامدهای نظریه‌های هنجاری}{19}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}نتایج در حوزهٔ حقوق و قانون‌گذاری}{19}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}نتایج در حوزهٔ تربیت اخلاقی}{19}{subsection.10.4}%
+\contentsline {subsection}{\numberline {10.5}نتایج در حوزهٔ روابط بین‌الملل}{20}{subsection.10.5}%
+\contentsline {section}{\numberline {11}نتیجه‌گیری و افق‌های پیش رو}{20}{section.11}%
+\contentsline {subsection}{\numberline {11.1}جمع‌بندی: نقاط کانونی و متغیر}{20}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}عدم تقلیل‌پذیری}{21}{subsection.11.2}%
+\contentsline {subsection}{\numberline {11.3}چالش‌های قرن بیست‌ویکم}{21}{subsection.11.3}%
+\contentsline {subsection}{\numberline {11.4}پیشنهادات پژوهشی}{21}{subsection.11.4}%
+\contentsline {section}{کتاب‌نامه}{22}{figure.6}%
+\contentsline {section}{پیوست: واژه‌نامه}{25}{Item.98}%
+\contentsline {section}{\numberline {12}سنت‌های غیرغربی در فلسفهٔ اخلاق}{25}{section.12}%
+\contentsline {subsection}{\numberline {12.1}اخلاق در سنت اسلامی}{25}{subsection.12.1}%
+\contentsline {subsubsection}{\numberline {12.1.1}اخلاق فلسفی}{25}{subsubsection.12.1.1}%
+\contentsline {subsubsection}{\numberline {12.1.2}اخلاق عرفانی}{25}{subsubsection.12.1.2}%
+\contentsline {subsubsection}{\numberline {12.1.3}اخلاق کلامی}{26}{subsubsection.12.1.3}%
+\contentsline {subsection}{\numberline {12.2}اخلاق کنفوسیوسی}{26}{subsection.12.2}%
+\contentsline {subsubsection}{\numberline {12.2.1}\textit {\color {AccentTeal}کنفوسیوس} (۵۵۱--۴۷۹ ق.م)}{26}{subsubsection.12.2.1}%
+\contentsline {subsubsection}{\numberline {12.2.2}\textit {\color {AccentTeal}منسیوس} (۳۷۲--۲۸۹ ق.م)}{26}{subsubsection.12.2.2}%
+\contentsline {subsubsection}{\numberline {12.2.3}\textit {\color {AccentTeal}شیون‌تزه} (حدود ۳۱۰--۲۳۵ ق.م)}{27}{subsubsection.12.2.3}%
+\contentsline {subsection}{\numberline {12.3}اخلاق بودایی}{27}{subsection.12.3}%
+\contentsline {subsection}{\numberline {12.4}اخلاق آفریقایی: اوبونتو}{27}{subsection.12.4}%
+\contentsline {section}{\numberline {13}نقشهٔ جامع اندیشمندان محوری}{29}{section.13}%
+\contentsline {section}{\numberline {14}تحلیل عمیق نقاط اختلاف و تنش}{29}{section.14}%
+\contentsline {subsection}{\numberline {14.1}تنش اول: عینیت در برابر ذهنیت اخلاقی}{29}{subsection.14.1}%
+\contentsline {subsection}{\numberline {14.2}تنش دوم: عقل در برابر عاطفه}{30}{subsection.14.2}%
+\contentsline {subsection}{\numberline {14.3}تنش سوم: عام‌گرایی در برابر بافت‌گرایی}{31}{subsection.14.3}%
+\contentsline {subsection}{\numberline {14.4}تنش چهارم: اخلاق فردی در برابر ساختاری}{31}{subsection.14.4}%
+\contentsline {subsection}{\numberline {14.5}تنش پنجم: نسبیت‌گرایی فرهنگی در برابر جهان‌شمولی}{31}{subsection.14.5}%
+\contentsline {section}{\numberline {15}روان‌شناسی اخلاقی تجربی: پل میان فلسفه و علم}{32}{section.15}%
+\contentsline {subsection}{\numberline {15.1}مدل شهودگرایی اجتماعی هایت}{32}{subsection.15.1}%
+\contentsline {subsection}{\numberline {15.2}مدل فرایند دوگانهٔ گرین}{33}{subsection.15.2}%
+\contentsline {subsection}{\numberline {15.3}اثر کنوب و فلسفهٔ تجربی}{33}{subsection.15.3}%
+\contentsline {section}{\numberline {16}نمودار ترکیبی جامع: معماری فلسفهٔ اخلاق}{33}{section.16}%
+\contentsline {section}{\numberline {17}جدول جامع مقایسه‌ای مکاتب}{34}{section.17}%
+\contentsline {section}{\numberline {18}پرسش‌های باز و مسیرهای پژوهشی آینده}{35}{section.18}%
+\contentsline {subsection}{\numberline {18.1}ده پرسش باز در فلسفهٔ اخلاق معاصر}{35}{subsection.18.1}%
+\contentsline {subsection}{\numberline {18.2}نقشهٔ راه پژوهشی: حوزه‌ها و پژوهشگران شاخص}{36}{subsection.18.2}%
+\contentsline {section}{\numberline {19}جنبش‌های اخلاقی معاصر و تأثیر اجتماعی}{36}{section.19}%
+\contentsline {subsection}{\numberline {19.1}نوع‌دوستی مؤثر (\lr {Effective Altruism})}{36}{subsection.19.1}%
+\contentsline {subsection}{\numberline {19.2}جنبش حقوق حیوانات}{37}{subsection.19.2}%
+\contentsline {subsection}{\numberline {19.3}الهیات آزادی‌بخش و اخلاق رهایی}{37}{subsection.19.3}%
+\contentsline {subsection}{\numberline {19.4}جنبش آلتروئیسم طولانی‌مدت (\lr {Longtermism})}{37}{subsection.19.4}%
+\contentsline {section}{\numberline {20}اصول اخلاقی خشونت هدفمند و تدبیرشده: عدم خشونت کور}{38}{section.20}%
+\contentsline {subsection}{\numberline {20.1}نُه اصل اخلاقی برای تدبیر حدود خشونت و مقابلهٔ دشمنانه}{38}{subsection.20.1}%
+\contentsline {subsection}{\numberline {20.2}تحلیل تطبیقی: خشونت هدفمند از منظر مکاتب مختلف}{40}{subsection.20.2}%
+\contentsline {subsection}{\numberline {20.3}تنش میان صلح‌طلبی و مقاومت مسلحانهٔ مشروع}{40}{subsection.20.3}%
+\contentsline {section}{\numberline {21}نمودار درختی جامع مکاتب فلسفهٔ اخلاق}{41}{section.21}%
+\contentsline {section}{پیوست: منابع فارسی}{41}{figure.10}%
+\contentsline {section}{پیوست: فهرست اندیشمندان}{42}{Item.133}%
+\contentsline {section}{یادداشت پایانی}{42}{table.8}%
+\contentsfinish 
