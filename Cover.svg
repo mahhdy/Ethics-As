@@ -1,151 +1,182 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
   <defs>
-    <!-- Complex gradients -->
-    <linearGradient id="bgCoverMain" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0A192F;stop-opacity:1"/>
-      <stop offset="30%" style="stop-color:#1A237E;stop-opacity:1"/>
-      <stop offset="70%" style="stop-color:#4A148C;stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:#1A1A2E;stop-opacity:1"/>
+    <!-- Background gradient -->
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1B2A;stop-opacity:1"/>
+      <stop offset="25%" style="stop-color:#1A237E;stop-opacity:1"/>
+      <stop offset="55%" style="stop-color:#283593;stop-opacity:1"/>
+      <stop offset="80%" style="stop-color:#1B0A3C;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0D1B2A;stop-opacity:1"/>
     </linearGradient>
-    
-    <radialGradient id="centerGlow" cx="50%" cy="45%" r="50%">
-      <stop offset="0%" style="stop-color:#F9A825;stop-opacity:0.2"/>
-      <stop offset="50%" style="stop-color:#E91E63;stop-opacity:0.08"/>
+
+    <!-- Central glow -->
+    <radialGradient id="centerGlow" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" style="stop-color:#F9A825;stop-opacity:0.18"/>
+      <stop offset="40%" style="stop-color:#00695C;stop-opacity:0.08"/>
       <stop offset="100%" style="stop-color:#000000;stop-opacity:0"/>
     </radialGradient>
-    
-    <linearGradient id="goldTitle" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <!-- Gold gradient for titles -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#FFD54F;stop-opacity:1"/>
-      <stop offset="30%" style="stop-color:#F9A825;stop-opacity:1"/>
-      <stop offset="70%" style="stop-color:#FF6F00;stop-opacity:1"/>
+      <stop offset="35%" style="stop-color:#F9A825;stop-opacity:1"/>
+      <stop offset="65%" style="stop-color:#FF8F00;stop-opacity:1"/>
       <stop offset="100%" style="stop-color:#FFD54F;stop-opacity:1"/>
     </linearGradient>
 
-    <linearGradient id="purpleShine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#CE93D8;stop-opacity:1"/>
-      <stop offset="50%" style="stop-color:#AB47BC;stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:#CE93D8;stop-opacity:1"/>
+    <!-- Teal gradient for subtitles -->
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#80CBC4;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#00897B;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#80CBC4;stop-opacity:1"/>
     </linearGradient>
 
     <!-- Filters -->
-    <filter id="shadowHeavy">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.6"/>
+    <filter id="heavyShadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
     </filter>
-    
-    <filter id="shadowSoft">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    <filter id="softShadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.3"/>
     </filter>
-
-    <filter id="glowGold">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feFlood flood-color="#F9A825" flood-opacity="0.4"/>
+    <filter id="goldGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feFlood flood-color="#F9A825" flood-opacity="0.35"/>
+      <feComposite in2="blur" operator="in" result="glowOut"/>
+      <feComposite in="SourceGraphic" in2="glowOut" operator="over"/>
+    </filter>
+    <filter id="tealGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-color="#00897B" flood-opacity="0.3"/>
       <feComposite in2="blur" operator="in" result="glowOut"/>
       <feComposite in="SourceGraphic" in2="glowOut" operator="over"/>
     </filter>
 
-    <!-- Patterns -->
-    <pattern id="dotsPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
-      <circle cx="5" cy="5" r="1.5" fill="#F9A825" opacity="0.15"/>
-      <circle cx="25" cy="25" r="1.5" fill="#CE93D8" opacity="0.12"/>
+    <!-- Dot pattern -->
+    <pattern id="dots" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.2" fill="#F9A825" opacity="0.1"/>
+      <circle cx="31" cy="31" r="1.2" fill="#80CBC4" opacity="0.08"/>
     </pattern>
   </defs>
 
   <!-- Background layers -->
-  <rect width="1080" height="1350" fill="url(#bgCoverMain)"/>
+  <rect width="1080" height="1350" fill="url(#bgMain)"/>
   <rect width="1080" height="1350" fill="url(#centerGlow)"/>
-  <rect width="1080" height="1350" fill="url(#dotsPattern)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
 
-  <!-- Decorative geometric shapes -->
-  <g opacity="0.06">
-    <polygon points="540,150 640,350 440,350" fill="#F9A825"/>
-    <circle cx="150" cy="300" r="200" fill="none" stroke="#CE93D8" stroke-width="2"/>
-    <circle cx="930" cy="1050" r="250" fill="none" stroke="#F9A825" stroke-width="2"/>
-    <rect x="700" y="200" width="200" height="200" rx="20" fill="none" stroke="#FFFFFF" stroke-width="1" transform="rotate(25 800 300)"/>
+  <!-- Decorative concentric circles representing layers of ethics -->
+  <g opacity="0.06" fill="none" stroke-width="1.5">
+    <circle cx="540" cy="500" r="650" stroke="#F9A825"/>
+    <circle cx="540" cy="500" r="550" stroke="#00897B"/>
+    <circle cx="540" cy="500" r="450" stroke="#CE93D8"/>
+    <circle cx="540" cy="500" r="350" stroke="#FFFFFF"/>
+    <circle cx="540" cy="500" r="250" stroke="#F9A825"/>
   </g>
 
-  <!-- Large decorative circles -->
-  <g opacity="0.08" fill="none">
-    <circle cx="540" cy="675" r="600" stroke="#F9A825" stroke-width="1"/>
-    <circle cx="540" cy="675" r="500" stroke="#CE93D8" stroke-width="0.8"/>
-    <circle cx="540" cy="675" r="400" stroke="#FFFFFF" stroke-width="0.6"/>
+  <!-- Decorative geometric elements -->
+  <g opacity="0.05">
+    <!-- Triangle (representing ternary ethics structure) -->
+    <polygon points="540,200 700,500 380,500" fill="none" stroke="#F9A825" stroke-width="2"/>
+    <polygon points="540,230 680,490 400,490" fill="none" stroke="#00897B" stroke-width="1.5"/>
+
+    <!-- Corner decorations -->
+    <rect x="50" y="50" width="100" height="100" rx="10" fill="none" stroke="#FFFFFF" stroke-width="1" transform="rotate(15 100 100)"/>
+    <rect x="930" y="50" width="100" height="100" rx="10" fill="none" stroke="#FFFFFF" stroke-width="1" transform="rotate(-15 980 100)"/>
+    <circle cx="100" cy="1200" r="120" fill="none" stroke="#CE93D8" stroke-width="1"/>
+    <circle cx="980" cy="1200" r="120" fill="none" stroke="#F9A825" stroke-width="1"/>
   </g>
 
   <!-- Top ornamental line -->
-  <g transform="translate(540, 140)">
-    <rect x="-200" y="0" width="400" height="3" rx="1.5" fill="url(#goldTitle)" filter="url(#glowGold)"/>
-    <circle cx="-220" cy="1.5" r="6" fill="url(#goldTitle)"/>
-    <circle cx="220" cy="1.5" r="6" fill="url(#goldTitle)"/>
-    <circle cx="0" cy="1.5" r="8" fill="url(#goldTitle)" filter="url(#glowGold)"/>
+  <g transform="translate(540, 110)">
+    <rect x="-220" y="0" width="440" height="2.5" rx="1.25" fill="url(#goldGrad)" filter="url(#goldGlow)"/>
+    <circle cx="-240" cy="1.25" r="5" fill="url(#goldGrad)"/>
+    <circle cx="240" cy="1.25" r="5" fill="url(#goldGrad)"/>
+    <circle cx="0" cy="1.25" r="7" fill="url(#goldGrad)" filter="url(#goldGlow)"/>
   </g>
 
-  <!-- Small category badge -->
-  <rect x="340" y="180" width="400" height="50" rx="25" fill="#F9A825" fill-opacity="0.15" stroke="#F9A825" stroke-width="1.5"/>
-  <text x="540" y="213" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="22" fill="#F9A825" letter-spacing="6" direction="rtl">فلسفهٔ سیاسی  •  اخلاق</text>
+  <!-- Category badge -->
+  <rect x="320" y="140" width="440" height="48" rx="24" fill="#F9A825" fill-opacity="0.12" stroke="#F9A825" stroke-width="1.2"/>
+  <text x="540" y="172" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="20" fill="#F9A825" letter-spacing="5" direction="rtl">فلسفه  •  فرااخلاق  •  مقالهٔ مروری</text>
 
-  <!-- Main Title Group -->
-  <g transform="translate(540, 330)">
-    <!-- "اخلاق" -->
-    <text x="0" y="0" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="900" font-size="110" fill="#FFFFFF" filter="url(#shadowHeavy)" opacity="0.95">اخلاق</text>
-    
-    <!-- "براندازی" with gradient -->
-    <text x="0" y="130" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="900" font-size="110" fill="url(#goldTitle)" filter="url(#shadowHeavy)">براندازی</text>
-  </g>
+  <!-- Main Title: "اخلاق" -->
+  <text x="540" y="310" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="900" font-size="120" fill="#FFFFFF" filter="url(#heavyShadow)" opacity="0.97">اخلاق</text>
 
-  <!-- Subtitle divider -->
-  <g transform="translate(540, 520)">
-    <line x1="-250" y1="0" x2="-50" y2="0" stroke="url(#purpleShine)" stroke-width="2"/>
-    <circle cx="0" cy="0" r="8" fill="url(#goldTitle)" filter="url(#glowGold)"/>
-    <line x1="50" y1="0" x2="250" y2="0" stroke="url(#purpleShine)" stroke-width="2"/>
+  <!-- Subtitle divider 1 -->
+  <g transform="translate(540, 350)">
+    <line x1="-260" y1="0" x2="-60" y2="0" stroke="url(#tealGrad)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="url(#goldGrad)" filter="url(#goldGlow)"/>
+    <line x1="60" y1="0" x2="260" y2="0" stroke="url(#tealGrad)" stroke-width="2"/>
   </g>
 
   <!-- Subtitle lines -->
-  <text x="540" y="590" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="32" fill="#E8EAF6" direction="rtl" opacity="0.9">حاشیه علیه متن</text>
-  <text x="540" y="640" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="28" fill="#CE93D8" direction="rtl" opacity="0.85">حق عصیان، اخلاق دشمنی</text>
-  <text x="540" y="685" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="28" fill="#CE93D8" direction="rtl" opacity="0.85">و راه میانهٔ آزادی‌خواهی</text>
+  <text x="540" y="420" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="38" fill="url(#goldGrad)" filter="url(#softShadow)" direction="rtl">هستی‌شناسی و معرفت‌شناسی اخلاقی</text>
+  <text x="540" y="475" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="28" fill="#B0BEC5" direction="rtl" opacity="0.9">مکاتب، اندیشمندان، جدال‌ها، اجماع‌ها و افق‌های پژوهشی</text>
 
-  <!-- Central Question Box -->
-  <rect x="100" y="750" width="880" height="240" rx="24" fill="#FFFFFF" fill-opacity="0.04" stroke="url(#goldTitle)" stroke-width="2" filter="url(#shadowSoft)"/>
-  
-  <text x="540" y="820" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="30" fill="#F9A825" direction="rtl" filter="url(#glowGold)">سؤال محوری:</text>
-  
-  <text x="540" y="880" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="28" fill="#FFFFFF" direction="rtl">وقتی تحت ستم سیستماتیک قرار داری</text>
-  <text x="540" y="925" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="28" fill="#FFFFFF" direction="rtl">مبارزه چه اخلاقی دارد؟</text>
-  <text x="540" y="970" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="24" fill="#B0BEC5" direction="rtl" font-style="italic">و چگونه در دشمنی با شیطان، به شیطان بدل نشویم؟</text>
+  <!-- Three pillars of ethics visualization -->
+  <g transform="translate(540, 640)">
+    <!-- Metaethics circle -->
+    <circle cx="-200" cy="0" r="80" fill="#1A237E" fill-opacity="0.35" stroke="#7986CB" stroke-width="2" filter="url(#softShadow)"/>
+    <text x="-200" y="-10" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="22" fill="#C5CAE9" direction="rtl">فرااخلاق</text>
+    <text x="-200" y="20" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="15" fill="#9FA8DA" direction="rtl">هستی‌شناسی</text>
+    <text x="-200" y="40" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="15" fill="#9FA8DA" direction="rtl">معرفت‌شناسی</text>
+
+    <!-- Normative Ethics circle -->
+    <circle cx="0" cy="-50" r="80" fill="#00695C" fill-opacity="0.3" stroke="#80CBC4" stroke-width="2" filter="url(#softShadow)"/>
+    <text x="0" y="-65" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="22" fill="#B2DFDB" direction="rtl">اخلاق هنجاری</text>
+    <text x="0" y="-35" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="15" fill="#80CBC4" direction="rtl">فضیلت • وظیفه • پیامد</text>
+
+    <!-- Applied Ethics circle -->
+    <circle cx="200" cy="0" r="80" fill="#E65100" fill-opacity="0.25" stroke="#FFB74D" stroke-width="2" filter="url(#softShadow)"/>
+    <text x="200" y="-10" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="22" fill="#FFE0B2" direction="rtl">اخلاق کاربردی</text>
+    <text x="200" y="20" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="15" fill="#FFCC80" direction="rtl">پزشکی • فناوری</text>
+    <text x="200" y="40" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="15" fill="#FFCC80" direction="rtl">محیط‌زیست</text>
+
+    <!-- Connecting arcs between circles -->
+    <line x1="-120" y1="-15" x2="-80" y2="-35" stroke="#B0BEC5" stroke-width="1" opacity="0.3"/>
+    <line x1="80" y1="-35" x2="120" y2="-15" stroke="#B0BEC5" stroke-width="1" opacity="0.3"/>
+    <line x1="-120" y1="0" x2="120" y2="0" stroke="#B0BEC5" stroke-width="0.8" opacity="0.15" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Key questions box -->
+  <rect x="90" y="790" width="900" height="250" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="url(#tealGrad)" stroke-width="1.5" filter="url(#softShadow)"/>
+
+  <text x="540" y="840" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="24" fill="#80CBC4" direction="rtl" filter="url(#tealGlow)">پرسش‌های بنیادین</text>
+
+  <text x="540" y="885" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="22" fill="#E8EAF6" direction="rtl" opacity="0.9">آیا واقعیت‌های اخلاقی وجود دارند؟</text>
+  <text x="540" y="920" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="22" fill="#E8EAF6" direction="rtl" opacity="0.85">چگونه می‌توان به شناخت اخلاقی دست یافت؟</text>
+  <text x="540" y="955" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="22" fill="#E8EAF6" direction="rtl" opacity="0.8">خوب چیست؟ وظیفه چیست؟ چگونه باید زیست؟</text>
+  <text x="540" y="1000" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="18" fill="#B0BEC5" direction="rtl" opacity="0.7" font-style="italic">مروری بر ۳۰ قرن اندیشهٔ اخلاقی بشر</text>
 
   <!-- Feature highlights -->
-  <g transform="translate(540, 1050)">
-    <!-- Three key points side by side -->
+  <g transform="translate(540, 1100)">
+    <!-- Left circle: Thinkers -->
     <g transform="translate(-280, 0)">
-      <circle cx="0" cy="0" r="40" fill="#1B5E20" fill-opacity="0.3" stroke="#4CAF50" stroke-width="2"/>
-      <text x="0" y="8" text-anchor="middle" font-size="32">📊</text>
-      <text x="0" y="60" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="18" fill="#A5D6A7" direction="rtl">تحلیل تطبیقی</text>
-      <text x="0" y="85" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#81C784" direction="rtl">۳۰۰+ جنبش</text>
+      <circle cx="0" cy="0" r="42" fill="#1B5E20" fill-opacity="0.25" stroke="#66BB6A" stroke-width="1.5"/>
+      <text x="0" y="7" text-anchor="middle" font-size="30">🏛️</text>
+      <text x="0" y="55" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#A5D6A7" direction="rtl">۳۰+ اندیشمند</text>
+      <text x="0" y="78" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="14" fill="#81C784" direction="rtl">غربی و غیرغربی</text>
     </g>
-
+    <!-- Center circle: Schools -->
     <g transform="translate(0, 0)">
-      <circle cx="0" cy="0" r="40" fill="#4A148C" fill-opacity="0.3" stroke="#CE93D8" stroke-width="2"/>
-      <text x="0" y="8" text-anchor="middle" font-size="32">📚</text>
-      <text x="0" y="60" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="18" fill="#CE93D8" direction="rtl">منابع جامع</text>
-      <text x="0" y="85" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#BA68C8" direction="rtl">۸۰+ کتاب</text>
+      <circle cx="0" cy="0" r="42" fill="#4A148C" fill-opacity="0.25" stroke="#CE93D8" stroke-width="1.5"/>
+      <text x="0" y="7" text-anchor="middle" font-size="30">📚</text>
+      <text x="0" y="55" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#CE93D8" direction="rtl">۱۵+ مکتب اخلاقی</text>
+      <text x="0" y="78" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="14" fill="#BA68C8" direction="rtl">تحلیل تطبیقی جامع</text>
     </g>
-
+    <!-- Right circle: References -->
     <g transform="translate(280, 0)">
-      <circle cx="0" cy="0" r="40" fill="#B71C1C" fill-opacity="0.3" stroke="#EF5350" stroke-width="2"/>
-      <text x="0" y="8" text-anchor="middle" font-size="32">🇮🇷</text>
-      <text x="0" y="60" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="18" fill="#EF9A9A" direction="rtl">مورد ایران</text>
-      <text x="0" y="85" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#E57373" direction="rtl">۴۷ سال</text>
+      <circle cx="0" cy="0" r="42" fill="#E65100" fill-opacity="0.25" stroke="#FFB74D" stroke-width="1.5"/>
+      <text x="0" y="7" text-anchor="middle" font-size="30">🔬</text>
+      <text x="0" y="55" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="16" fill="#FFCC80" direction="rtl">۷۰+ منبع علمی</text>
+      <text x="0" y="78" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="14" fill="#FFB74D" direction="rtl">فارسی و انگلیسی</text>
     </g>
   </g>
 
-  <!-- Bottom decorative bar -->
-  <rect x="0" y="1220" width="1080" height="130" fill="#000000" fill-opacity="0.3"/>
-  
-  <text x="540" y="1270" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="24" fill="#B0BEC5" direction="rtl">مقاله‌ای جامع و تحلیلی دربارهٔ</text>
-  <text x="540" y="1310" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="28" fill="#F9A825" direction="rtl">مبانی، ابعاد و چالش‌های اخلاقی مقاومت</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="1225" width="1080" height="125" fill="#000000" fill-opacity="0.35"/>
+
+  <text x="540" y="1270" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="22" fill="#B0BEC5" direction="rtl">نوشتهٔ</text>
+  <text x="540" y="1310" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-weight="700" font-size="30" fill="url(#goldGrad)" direction="rtl">مهدی سالم</text>
 
   <!-- Bottom ornamental line -->
-  <rect x="340" y="1325" width="400" height="2" rx="1" fill="url(#goldTitle)" opacity="0.4"/>
-
-  <!-- Swipe indicator -->
-  <text x="540" y="1340" text-anchor="middle" font-family="Vazirmatn, Tahoma, Arial" font-size="18" fill="#78909C" direction="rtl">⟵  برای شروع، ورق بزنید</text>
+  <rect x="360" y="1330" width="360" height="2" rx="1" fill="url(#goldGrad)" opacity="0.4"/>
 </svg>
